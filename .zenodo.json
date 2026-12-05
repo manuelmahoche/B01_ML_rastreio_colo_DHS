@@ -1,1 +1,43 @@
-{"upload_type": "software", "title": "Code for: Predicting never-screening for cervical cancer in sub-Saharan Africa: development and cross-country validation of machine learning models using Demographic and Health Surveys data", "creators": [{"name": "Mahoche, Manuel", "affiliation": "University of São Paulo, Brazil; Lúrio University, Mozambique", "orcid": "0000-0002-9784-6402"}, {"name": "Xavier, Sancho Pedro", "affiliation": "University of São Paulo, Brazil", "orcid": "0000-0001-9493-4098"}, {"name": "Houvessou, Gbenankpon Mathias", "affiliation": "Federal University of Pelotas, Brazil", "orcid": "0000-0003-3401-2547"}, {"name": "Waldman, Eliseu Alves", "affiliation": "University of São Paulo, Brazil", "orcid": "0000-0001-7807-6898"}, {"name": "Chiavegatto Filho, Alexandre Dias Porto", "affiliation": "University of São Paulo, Brazil", "orcid": "0000-0003-3251-9600"}], "description": "<p>Analysis code for the study Predicting never-screening for cervical cancer in sub-Saharan Africa: development and cross-country validation of machine learning models using Demographic and Health Surveys data.</p><p>The code reproduces data preparation, model development (elastic net, random forest, XGBoost, LightGBM and a parsimonious eight-predictor model), cluster-grouped cross-validation, leave-one-country-out validation with random-effects meta-analysis, recalibration, subgroup performance and decision curve analysis, using 13 DHS-8 surveys (2021-2024; women aged 30-49 years).</p><p>DHS microdata are not included. They can be requested from The DHS Program (https://dhsprogram.com).</p>", "keywords": ["Cervical cancer screening", "Machine learning", "Clinical prediction model", "External validation", "Decision curve analysis", "Sub-Saharan Africa", "Demographic and Health Surveys"], "license": "MIT", "language": "eng"}
+{
+  "upload_type": "software",
+  "title": "Code for: Predicting never-screening for cervical cancer in sub-Saharan Africa: development and cross-country validation of machine learning models using Demographic and Health Surveys data",
+  "creators": [
+    {
+      "name": "Mahoche, Manuel",
+      "affiliation": "University of São Paulo, Brazil; Lúrio University, Mozambique",
+      "orcid": "0000-0002-9784-6402"
+    },
+    {
+      "name": "Xavier, Sancho Pedro",
+      "affiliation": "University of São Paulo, Brazil",
+      "orcid": "0000-0001-9493-4098"
+    },
+    {
+      "name": "Houvessou, Gbenankpon Mathias",
+      "affiliation": "Federal University of Pelotas, Brazil",
+      "orcid": "0000-0003-3401-2547"
+    },
+    {
+      "name": "Waldman, Eliseu Alves",
+      "affiliation": "University of São Paulo, Brazil",
+      "orcid": "0000-0001-7807-6898"
+    },
+    {
+      "name": "Chiavegatto Filho, Alexandre Dias Porto",
+      "affiliation": "University of São Paulo, Brazil",
+      "orcid": "0000-0003-3251-9600"
+    }
+  ],
+  "description": "<p>Analysis code and the workbook of main results for the study <em>Predicting never-screening for cervical cancer in sub-Saharan Africa: development and cross-country validation of machine learning models using Demographic and Health Surveys data</em>.</p><p><strong>Objective.</strong> To develop and validate across countries machine learning models that predict never having been screened for cervical cancer in sub-Saharan Africa, and to compare their net benefit with offering screening to all eligible women (universal offer).</p><p><strong>Data and methods.</strong> Thirteen Demographic and Health Surveys (DHS-8, 2021-2024; 101,120 women aged 30-49 years). Elastic net, random forest, XGBoost, LightGBM and a parsimonious eight-predictor model were compared with cluster-grouped cross-validation and with leave-one-country-out validation pooled by random-effects meta-analysis. The code also covers recalibration in a new country, performance by subgroup, SHAP importance and decision curve analysis.</p><p><strong>Main results.</strong> Pooled never-screening prevalence was 88.6% (95% CI 88.3-88.9), from 37.7% in Lesotho to 98.9% in DR Congo. AUROC was 0.80-0.81 in cross-validation but about 0.70 within countries. In cross-country validation, the meta-analytic within-country AUROC of the elastic net was 0.70 (95% CI 0.66-0.74; prediction interval 0.51-0.84; I² = 97%), with a calibration slope of 0.78; the other models performed similarly. Without DR Congo, the pooled AUROC fell from 0.76 to 0.71. Updating the intercept with 5% of local women brought the observed/expected ratio to 1.00. AUROC was lower in the richest (0.68) than in the poorest quintile (0.78). Previous HIV testing and cluster-level use of health services were the main predictors. No model had greater net benefit than universal offer below a 68% threshold; prioritising the 10% of women at highest risk captured 11.2% of the never-screened (maximum possible 11.3%).</p><p><strong>Conclusion.</strong> In low-coverage settings, screening should be offered to all eligible women attending health services, together with community outreach, since about half of never-screened women had no recent facility visit. After local recalibration, the models may help with planning and outreach, but not with individual triage.</p><p><strong>Contents.</strong> <code>R/</code> (main analysis 01-18), <code>R/funcoes/</code> (functions), <code>R/revisao/</code> (additional analyses), <code>run_all.R</code>, <code>renv.lock</code> and <code>output/main_analysis/07_resultados_rastreio_colo.xlsx</code> (aggregated results reported in the article). DHS microdata and individual-level derived data are not included; the surveys can be requested from The DHS Program (https://dhsprogram.com).</p>",
+  "keywords": [
+    "Cervical cancer screening",
+    "Machine learning",
+    "Clinical prediction model",
+    "External validation",
+    "Decision curve analysis",
+    "Sub-Saharan Africa",
+    "Demographic and Health Surveys"
+  ],
+  "license": "MIT",
+  "language": "eng"
+}
