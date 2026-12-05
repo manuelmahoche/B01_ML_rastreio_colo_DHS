@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24865420.svg)](https://doi.org/10.5281/zenodo.24865420)
+
 # Never having been screened for cervical cancer in 13 sub-Saharan African countries: prediction models
 
 Analysis code and the workbook of main results for: *Predicting never-screening for cervical cancer in sub-Saharan Africa: development and cross-country validation of machine learning models using Demographic and Health Surveys data* (Mahoche M, Xavier SP, Houvessou GM, Waldman EA, Chiavegatto Filho ADP).
